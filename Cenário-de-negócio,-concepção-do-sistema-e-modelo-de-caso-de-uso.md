@@ -28,6 +28,11 @@ Cliente:
 - Aprovar Modelo 3D: O cliente deseja aprovar o modelo 3D finalizado para produção.
 - Criar perfil de usuário: O cliente deseja criar um perfil na aplicação com suas informações pessoais e/ou profissionais.
 
+Fabricante de tecidos e materiais: 
+
+- Fornecer Informações sobre materiais e tecidos
+- Aprovar projetos baseado em disponibilidade de material
+
 O Designer de Moda pode criar e personalizar modelos 3D de roupas, ajustando detalhes como forma, tamanho, cor e textura, além de simular diferentes tecidos para visualizar o caimento da peça. Em seguida, o designer pode compartilhar o modelo 3D com o gerente de projeto, fabricante de tecidos e cliente para revisão e feedback. O Cliente revisa o modelo 3D proposto e aprova o design final, completando o ciclo de criação e aprovação de modelos 3D de moda. Esses casos de uso representam as interações essenciais entre os atores e a aplicação, visando atender às metas dos usuários envolvidos no processo de design de moda em modelos 3D.
 
 O caso de uso "Criar e Personalizar Modelo 3D" é essencial para a aplicação de design de moda em modelos 3D. Nele, o Designer de Moda inicia um novo projeto e cria o modelo 3D básico da peça de roupa, ajustando detalhes como forma, tamanho, cor, textura e padrões. Utilizando ferramentas de edição, o designer personaliza o modelo 3D e simula diferentes tecidos para visualizar o caimento da peça. Após concluir o design, o modelo 3D é salvo e compartilhado com o Fabricante de Tecidos e Materiais e/ou Cliente para revisão e feedback. Em caso de solicitações de alterações, o designer faz os ajustes necessários e reenvia o modelo 3D para revisão. Ao ser aprovado pelo Fabricante de Tecidos e Materiais e Cliente, o modelo 3D finalizado é exportado para produção. Este caso de uso é crítico para o sucesso da aplicação, pois representa a principal atividade dos designers de moda e é fundamental para a criação de coleções de moda em modelos 3D.
