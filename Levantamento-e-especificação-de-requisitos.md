@@ -69,3 +69,7 @@ As regras de negócio são diretrizes que orientam o comportamento do sistema em
 6. Segurança das Transações:
 * Regra: Todas as transações realizadas no sistema devem ser seguras, protegendo as informações sensíveis dos usuários.
 * Justificativa: Evitar fraudes e garantir a confidencialidade das informações financeiras dos usuários durante as transações.
+
+
+
+especificação criada com base no template fornecido no moodle. 
