@@ -5,12 +5,12 @@ Diagrama de Componentes:
 
 ## Descrição dos componentes do diagrama:
 
-Interface Gráfica (UI): Fornece a interface visual com a qual os usuários (designers e clientes) interagem. É onde os usuários podem criar, visualizar e manipular modelos 3D, acessar suas contas e utilizar as ferramentas de design.
-Servidor de API: Atua como intermediário entre a interface gráfica e os demais componentes do sistema. Processa requisições, executa a lógica de negócios e comunica-se com outros serviços e bancos de dados.
-Autenticador: Gerencia a autenticação de usuários, garantindo que apenas usuários autorizados possam acessar determinadas partes do sistema. Valida credenciais de login e mantém sessões de usuário.
-Gerenciador de Modelos 3D: Facilita a criação, edição e armazenamento de modelos 3D. Fornece ferramentas para designers manipularem os modelos e armazena informações sobre os modelos criados.
-Serviço de Armazenamento de Arquivos: Armazena os arquivos relacionados aos modelos 3D, incluindo texturas, materiais e outros recursos utilizados nos projetos.
-Gerenciador de Usuários: Gerencia as informações de perfil, preferências e permissões dos usuários. Permite que os administradores atualizem as informações dos usuários e que os usuários modifiquem seus perfis.
+* Interface Gráfica (UI): Fornece a interface visual com a qual os usuários (designers e clientes) interagem. É onde os usuários podem criar, visualizar e manipular modelos 3D, acessar suas contas e utilizar as ferramentas de design.
+* Servidor de API: Atua como intermediário entre a interface gráfica e os demais componentes do sistema. Processa requisições, executa a lógica de negócios e comunica-se com outros serviços e bancos de dados.
+* Autenticador: Gerencia a autenticação de usuários, garantindo que apenas usuários autorizados possam acessar determinadas partes do sistema. Valida credenciais de login e mantém sessões de usuário.
+* Gerenciador de Modelos 3D: Facilita a criação, edição e armazenamento de modelos 3D. Fornece ferramentas para designers manipularem os modelos e armazena informações sobre os modelos criados.
+* Serviço de Armazenamento de Arquivos: Armazena os arquivos relacionados aos modelos 3D, incluindo texturas, materiais e outros recursos utilizados nos projetos.
+* Gerenciador de Usuários: Gerencia as informações de perfil, preferências e permissões dos usuários. Permite que os administradores atualizem as informações dos usuários e que os usuários modifiquem seus perfis.
 
 
 
