@@ -1,4 +1,6 @@
 Diagrama de Componentes: 
+
+
 ![diagrama_componente](https://github.com/amandaskywalker/CoutureCanvas/assets/54778522/5097f7c0-e13f-4c30-893a-cc716dc2c050)
 
 
