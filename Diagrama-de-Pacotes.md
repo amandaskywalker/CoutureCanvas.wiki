@@ -1,4 +1,4 @@
-![Diagrama sem nome](https://github.com/amandaskywalker/CoutureCanvas/assets/54778522/707288f6-6c3c-41fd-adf4-721fade5e6f5)
+![Diagrama sem nome (1)](https://github.com/amandaskywalker/CoutureCanvas/assets/54778522/b19f9103-7bba-4ef9-b224-fd884c36b1da)
 
 A Arquitetura Limpa é um estilo de arquitetura de software que enfatiza a separação de preocupações e a organização do código em camadas concêntricas. Ela ajuda a manter o código mais organizado, facilitando a compreensão, a manutenção e o teste do software.
 
