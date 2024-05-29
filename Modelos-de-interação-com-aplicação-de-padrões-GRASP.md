@@ -1,4 +1,6 @@
-![Sequence diagram(2)](https://github.com/amandaskywalker/CoutureCanvas/assets/54778522/27f0c9b6-63c3-4523-96b5-6eac31ca7dd9)
+DIAGRAMA ATUALIZADO:
+![Sequence diagram](https://github.com/amandaskywalker/CoutureCanvas/assets/54778522/b999f93c-ccb4-444a-bb2a-26f2c8e5490d)
+
 
 
 Os padrões GRASP foram aplicados no diagrama de sequência de projeto da seguinte maneira:
